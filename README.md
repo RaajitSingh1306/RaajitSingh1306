@@ -1,8 +1,17 @@
-## Raajitt J Singh
+# Raajitt J Singh
 
-ML / Quant Finance projects
+Data science for credit risk and fraud. B.Tech CSE (Data Science), NIIT University, 2026.
 
-Current focus: volatility modelling, financial data pipelines, applied ML for credit and fraud.
+## Credit and fraud
+- **[Card Fraud Alerts](https://github.com/RaajitSingh1306/Card-Fraud-Alerts):** fraud scoring, SQL rules and a capped analyst review queue on IEEE-CIS
+- **[Credit Default Predictor](https://github.com/RaajitSingh1306/Credit-Default-Predictor):** PD model, WoE scorecard, calibration, drift and expected loss on Lending Club
+- **[On-Chain Fraud Detection](https://github.com/RaajitSingh1306/On-Chain-Fraud-Detection-System):** illicit transaction detection with GraphSAGE vs XGBoost on Elliptic
 
-**Domains**: quantitative finance · ML engineering · data pipelines  
-**Stack**: Python · FastAPI · Streamlit · Airflow · PySpark · DuckDB · SHAP · PyTorch
+## Other work
+- **[Volatility Intelligence](https://github.com/RaajitSingh1306/volatility-intelligence-platform):** walk-forward Nifty 50 volatility forecasting ([live demo](https://volatility-intelligence-platform.vercel.app))
+- **[SEBI RAG Bot](https://github.com/RaajitSingh1306/sebi-rag-bot):** cited answers from Indian regulatory PDFs
+- **[NSEI Stock Pipeline](https://github.com/RaajitSingh1306/NSEI-Daily-Stock-Pipeline):** DuckDB, dbt, Airflow and PySpark
+
+**Stack:** Python · SQL · scikit-learn · XGBoost · PyTorch · SHAP · FastAPI · DuckDB · dbt · Airflow · PySpark · Neo4j
+
+**Publication:** co-author, flooding attack detection in smart grid networks (ICICCD-2025, Springer)
