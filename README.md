@@ -1,4 +1,6 @@
 # Raajitt J Singh
+raajitsingh1306@gmail.com
+https://www.linkedin.com/in/raajitt-j-singh/
 
 Data science for credit risk and fraud. B.Tech CSE (Data Science), NIIT University, 2026.
 
